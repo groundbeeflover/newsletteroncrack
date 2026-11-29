@@ -52,7 +52,8 @@ Hostnames the routine couldn't reach because of the environment's network policy
 - `projectzero.google`: the network policy refuses it (403 on connect), checked 2026-11-15. Google Project Zero's old blogspot feed now redirects here. The host isn't in `course/link-hosts.txt` either.
 - `rss.hiivinternal.com`: the network policy refuses it, checked 2026-11-15. It serves the RSS feeds of Return on Security and tl;dr sec. (`rss.beehiiv.com` is refused too.)
 - `www.cisa.gov`: partly. The site itself (its CDN, not the network policy) answers 403 "Access Denied" to the advisories feed and the KEV catalog web page; the KEV JSON feed loads fine. Checked 2026-11-15.
-- `www.darkreading.com`: partly. The RSS feed loads, but article pages answer 403 with a bot challenge from the site, not the network policy. Checked 2026-11-15.
+- `www.darkreading.com`: partly. The RSS feed loads, but article pages answer 403 with a bot challenge from the site, not the network policy. Checked 2026-11-15, still the same 2026-11-29.
+- `www.bleepingcomputer.com`: partly. The RSS feed loads, but article pages answer 403 with a Cloudflare "Just a moment..." challenge from the site, not the network policy, so the routine can't read or link them. Checked 2026-11-29. Use another outlet for the same story.
 
 ## Broken feeds
 
