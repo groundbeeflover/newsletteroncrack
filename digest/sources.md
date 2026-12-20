@@ -49,11 +49,13 @@ The routine reads these feeds for the weekly news page, then uses web search to 
 
 Hostnames the routine couldn't reach because of the environment's network policy. Add them to the environment's allowed domains if you want them.
 
-- `projectzero.google`: the network policy refuses it (403 on connect), checked 2026-11-15. Google Project Zero's old blogspot feed now redirects here. The host isn't in `course/link-hosts.txt` either.
-- `rss.hiivinternal.com`: the network policy refuses it, checked 2026-11-15. It serves the RSS feeds of Return on Security and tl;dr sec. (`rss.beehiiv.com` is refused too.)
+- `projectzero.google`: the network policy refuses it (403 on connect), checked 2026-11-15, still the same 2026-12-20. Google Project Zero's old blogspot feed now redirects here. The host isn't in `course/link-hosts.txt` either.
+- `rss.hiivinternal.com`: the network policy refuses it, checked 2026-11-15, still the same 2026-12-20. It serves the RSS feeds of Return on Security and tl;dr sec. (`rss.beehiiv.com` is refused too.)
 - `www.cisa.gov`: partly. The site itself (its CDN, not the network policy) answers 403 "Access Denied" to the advisories feed and the KEV catalog web page; the KEV JSON feed loads fine. Checked 2026-11-15.
 - `www.darkreading.com`: partly. The RSS feed loads, but article pages answer 403 with a bot challenge from the site, not the network policy. Checked 2026-11-15, still the same 2026-11-29 and 2026-12-06.
 - `www.bleepingcomputer.com`: partly. The RSS feed loads, but article pages answer 403 with a Cloudflare "Just a moment..." challenge from the site, not the network policy, so the routine can't read or link them. Checked 2026-11-29. Use another outlet for the same story.
+- `www.securityweek.com`: partly. The RSS feed loads, but article pages now answer 403 with a Cloudflare "Just a moment..." challenge from the site, not the network policy, so the routine can't read or link them. Checked 2026-12-20. Use another outlet for the same story.
+- `isc.sans.edu`: partly. The full-text RSS feed loads, but diary pages now redirect to a captcha page ("Are you human?") from the site, not the network policy, and the feed carries only the first paragraph of some diaries. Checked 2026-12-20. Link a diary only if its full text could be read.
 
 ## Broken feeds
 
